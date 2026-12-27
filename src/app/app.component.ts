@@ -11,4 +11,7 @@ import { DUMMY_USERS } from './dummy-users';
 })
 export class AppComponent {
   user = DUMMY_USERS;
+  onSelectUser(event: string) {
+    console.log(event);
+  }
 }
